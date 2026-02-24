@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="todo-wrapper">
+            <div class="header-section">
+                <div class="header">
+                    <h1>🎓 Academic Tasks</h1>
+                    <p class="subtitle">Master your studies, one assignment at a time</p>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <span class="stat-icon">📚</span>
+                        <div>
+                            <span class="stat-label">Total</span>
+                            <span class="stat-value" id="totalTasks">0</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">✅</span>
+                        <div>
+                            <span class="stat-label">Completed</span>
+                            <span class="stat-value" id="completedTasks">0</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">📖</span>
+                        <div>
+                            <span class="stat-label">Pending</span>
+                            <span class="stat-value" id="remainingTasks">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="add-task-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        class="task-input" 
+                        placeholder="✍️ Write your assignment or study task..."
+                        autocomplete="off"
+                    >
+                    <input 
+                        type="number" 
+                        id="timerInput" 
+                        class="timer-input" 
+                        placeholder="⏱️ Minutes"
+                        min="0"
+                        max="180"
+                    >
+                    <button id="addBtn" class="add-btn">
+                        <span class="plus-icon">+</span>
+                    </button>
+                </div>
+                <div class="priority-selector">
+                    <label>Difficulty:</label>
+                    <div class="priority-buttons">
+                        <button class="priority-btn" data-priority="low" title="Easy">🟢 Easy</button>
+                        <button class="priority-btn active" data-priority="medium" title="Moderate">🟡 Moderate</button>
+                        <button class="priority-btn" data-priority="high" title="Challenging">🔴 Challenging</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tasks-grid" id="taskList">
+                <div class="empty-state">
+                    <div class="empty-icon">📖</div>
+                    <p>Start your academic journey by adding your first task!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="type.js"></script>
+</body>
+</html>
